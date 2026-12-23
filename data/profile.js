@@ -14,7 +14,7 @@ export default {
     title: "Ashok Kumar | SDE and backend developer",
     description:
       "Ashok Kumar is a backend-focused software engineer building scalable systems, efficient APIs and AI-powered applications.",
-    url: "https://ashok-kumar.me",
+    url: "https://ashok-kumar-dev.vercel.app",
   },
 
   person: {
@@ -139,7 +139,7 @@ export default {
         "An AI-driven study assistant that provides instant doubt resolution and contextual responses using NLP and real-time communication.",
       tags: ["React.js", "Node.js", "MongoDB", "Google Gemini API", "Socket.IO", "Tailwind CSS"],
       demo: "https://studygenie-7fc7.onrender.com/",
-      source: "https://github.com/ashokkumar272/StudyGenie.git",
+      source: "https://github.com/ashokkumar272/StudyGenie",
     },
     {
       title: "TrainBuddy – Social travel platform",
@@ -147,8 +147,8 @@ export default {
       category: ["Full stack"],
       description: "A real-time platform connecting train travelers using WebSockets and interest-based matching.",
       tags: ["React", "Node.js", "Express.js", "MongoDB", "Socket.IO", "REST APIs"],
-      demo: "https://trainbuddy.onrender.com/",
-      source: "https://github.com/ashokkumar272/TrainBuddy.git",
+      demo: "https://train-buddy.vercel.app/",
+      source: "https://github.com/ashokkumar272/TrainBuddy",
     },
     {
       title: "RunDown – AI task manager",
@@ -156,8 +156,7 @@ export default {
       category: ["AI", "Backend"],
       description: "Built an AI productivity assistant with Gemini and natural-language task extraction from Gmail and Google Calendar. OAuth 2.0 integrations automated scheduling, reached 90%+ deadline interpretation accuracy, and improved measured user productivity by 30%; adopted by 20+ beta testers within two weeks.",
       tags: ["Python", "Flask", "Gemini API", "Google Calendar/Gmail APIs", "Natural language processing", "OAuth 2.0"],
-      demo: "https://rundown-sx8n.onrender.com/",
-      source: "https://github.com/ashokkumar272/RunDown.git",
+      source: "https://github.com/ashokkumar272/rundown-email-task-planner",
     },
     {
       title: "FinLogix – Personal finance manager",
@@ -166,7 +165,7 @@ export default {
       description: "Full-stack personal finance platform with transaction tracking, dashboard analytics, JWT authentication, and AI-powered financial insights. Optimized PostgreSQL query patterns to maintain sub-200 ms response times under concurrent load.",
       tags: ["React", "TypeScript", "Flask", "PostgreSQL", "JWT", "REST APIs"],
       demo: "https://fin-logix.vercel.app",
-      source: "https://github.com/ashokkumar272/Finlogix",
+      source: "https://github.com/ashokkumar272/FinLogix",
     },
     {
       title: "Forever – Full-stack ecommerce platform",
@@ -175,7 +174,7 @@ export default {
       description: "Scalable ecommerce platform with secure authentication, product management, and payment integration.",
       tags: ["React", "Node.js", "Express.js", "MongoDB", "Stripe API"],
       demo: "https://forever-dl1q.onrender.com/",
-      source: "https://github.com/ashokkumar272/Forever.git",
+      source: "https://github.com/ashokkumar272/forever-storefront",
     },
   ],
 
