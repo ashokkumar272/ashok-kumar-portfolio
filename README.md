@@ -1,6 +1,18 @@
-# Ashok Kumar portfolio
+# Ashok Kumar · Software developer
 
-Static, build-free portfolio hosted on GitHub Pages at [ashok-kumar.me](https://ashok-kumar.me).
+[Open my portfolio](https://ashok-kumar-dev.vercel.app/) · [View my résumé](assets/Ashok_Kumar_Resume.pdf)
+
+## Selected projects
+
+| Project | Engineering focus |
+| --- | --- |
+| [StudyGenie](https://github.com/ashokkumar272/StudyGenie) | Mapping highlighted text back to Markdown so a student can ask a follow-up without losing the original lesson. |
+| [Multithreaded chat server](https://github.com/ashokkumar272/Multithreaded-Chat-Server) | Ordering concurrent broadcasts and checking delivery across 20 senders. |
+| [TrainBuddy](https://github.com/ashokkumar272/TrainBuddy) | Matching travelers by journey and connecting them through real-time chat. |
+
+## How the site works
+
+The site renders a JavaScript profile as reusable page sections. It runs as static HTML, CSS and JavaScript without a build step.
 
 ## Updating content
 
