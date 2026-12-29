@@ -359,3 +359,29 @@
     flex: 1;
   }
 }
+
+/* Skill labels and certification titles wrap instead of overflowing */
+.skill-card {
+  min-width: 0;
+}
+.skill-card-header h4,
+.cert-card h4 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.tag {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.subheading--spaced {
+  margin-top: var(--space-8);
+}
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.cert-card h4 {
+  font-size: 1rem;
+  line-height: 1.4;
+}

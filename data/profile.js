@@ -20,7 +20,7 @@ export default {
   person: {
     name: "Ashok Kumar",
     logo: "ASHOK", // text shown in the header
-    role: "SDE | Backend developer",
+    role: "Software Engineer",
     photo: "assets/profile.png",
     resume: "assets/Ashok_Kumar_Resume.pdf",
     email: "ashokkumar.vg2@gmail.com",
@@ -38,7 +38,7 @@ export default {
   hero: {
     greeting: "Hi, I'm",
     tagline:
-      "I build scalable backend systems and intelligent applications with a strong focus on performance, clean architecture, and reliability.",
+      "I build web, mobile, and desktop apps, taking ownership of everything from the user interface and backend APIs to deployment. At Autodesk, I built a C++ feature that helps Fusion users diagnose licensing issues.",
     // `href: "resume"` is a shortcut for person.resume
     actions: [
       { label: "Resume", href: "resume", icon: "fa-solid fa-file-arrow-down", variant: "primary", external: true },
@@ -48,29 +48,30 @@ export default {
 
   about: {
     paragraphs: [
-      "Computer Science undergraduate at SRM University-AP with a 9.04/10 CGPA, focused on backend engineering, system design, and AI. I build scalable systems and efficient APIs, and enjoy solving performance-critical problems with clean, well-structured code.",
+      "I’m a Computer Science student at SRM University–AP. I like spotting small frustrations in everyday tasks and building software to fix them.",
+      "During my SDE internship at **Autodesk**, I built C++ licensing diagnostics for Fusion and added one-click support reporting so users could skip manual log collection.",
+      "At **Edubot Technologies**, I built FinLogix, a full-stack personal finance app.",
+      "I’m certified in Java SE 17 and Oracle Cloud Infrastructure.",
     ],
   },
 
   skills: [
-    { group: "Languages", icon: "fa-solid fa-code", items: ["Java", "Python", "C++", "JavaScript", "TypeScript", "HTML/CSS", "SQL"] },
-    { group: "Frameworks", icon: "fa-solid fa-layer-group", items: ["React.js", "Node.js", "Express.js", "Flask", "Qt", "Tailwind CSS"] },
-    {
-      group: "Developer tools",
-      icon: "fa-solid fa-screwdriver-wrench",
-      items: ["Linux", "Docker", "Git", "GitHub Actions", "Postman", "REST APIs", "Socket.IO", "VS Code", "Copilot"],
-    },
-    { group: "Libraries", icon: "fa-solid fa-book", items: ["Pandas", "NumPy", "Matplotlib", "Scikit-Learn"] },
-    { group: "Databases", icon: "fa-solid fa-database", items: ["PostgreSQL", "MongoDB", "MySQL"] },
-    { group: "Cloud platforms", icon: "fa-solid fa-cloud", items: ["Microsoft Azure", "Azure OpenAI", "Oracle Cloud Infrastructure (OCI)", "AWS"] },
-    { group: "Core CS concepts", icon: "fa-solid fa-diagram-project", items: ["Data Structures & Algorithms", "OOP", "DBMS/RDBMS", "Multithreading", "System Design", "Software Engineering"] },
-    {
-      group: "Certifications",
-      icon: "fa-solid fa-certificate",
-      items: ["Oracle Certified Professional: Java SE 17 Developer", "Oracle Cloud Infrastructure Architect Associate", "AWS Educate: Machine Learning Foundations", "AWS Educate: Cloud 101"],
-    },
+    { group: "Languages", icon: "fa-solid fa-code", items: ["Java", "C++", "Python", "SQL", "TypeScript", "JavaScript"] },
+    { group: "Backend & APIs", icon: "fa-solid fa-server", items: ["Spring Boot", "FastAPI", "Flask", "Node.js", "Express.js", "REST APIs"] },
+    { group: "Systems & Networking", icon: "fa-solid fa-network-wired", items: ["Multithreading", "Thread Pools", "Socket Programming", "TCP/IP", "WebSockets", "Socket.IO"] },
+    { group: "Databases & Persistence", icon: "fa-solid fa-database", items: ["PostgreSQL", "MySQL", "MongoDB", "SQL Query Optimization", "Spring Data JPA", "Hibernate"] },
+    { group: "Authentication & Access Control", icon: "fa-solid fa-user-shield", items: ["OAuth 2.0", "JWT", "Role-Based Access Control"] },
+    { group: "Frontend & Desktop", icon: "fa-solid fa-display", items: ["React", "Qt", "HTML/CSS", "Tailwind CSS"] },
+    { group: "Cloud & Developer Tools", icon: "fa-solid fa-cloud", items: ["Azure", "Docker", "Linux", "Git", "GitHub Actions", "Maven"] },
+    { group: "AI Integration", icon: "fa-solid fa-robot", items: ["Azure OpenAI", "Gemini API", "Semantic Search", "Document Q&A"] },
   ],
 
+  certifications: [
+    { title: "Oracle Certified Professional: Java SE 17 Developer", icon: "fa-solid fa-certificate" },
+    { title: "Oracle Cloud Infrastructure Architect Associate", icon: "fa-solid fa-certificate" },
+    { title: "AWS Educate: Machine Learning Foundations", icon: "fa-solid fa-certificate" },
+    { title: "AWS Educate: Cloud 101", icon: "fa-solid fa-certificate" },
+  ],
   experience: [
     {
       role: "Software Development Engineer (SDE) Intern",
@@ -122,16 +123,6 @@ export default {
       source: "https://github.com/ashokkumar272/Multithreaded-Chat-Server",
     },
     {
-      title: "Calmify – Mental health support platform",
-      image: "assets/calmify.png",
-      category: ["AI", "Full stack"],
-      description:
-        "Built a full-stack mental wellness platform with an AI triage chatbot integrating PHQ-9 assessments and directing users to appropriate care 3x faster than manual intake. AES-256 encrypted chat, JWT-based role access, and a multilingual resource library reduced crisis-resource access time by 40%.",
-      tags: ["React.js", "Node.js", "MongoDB", "Azure OpenAI", "Socket.IO", "AES-256", "JWT/RBAC"],
-      demo: "https://calmify-frontend-363o.onrender.com/",
-      source: "https://github.com/ashokkumar272/Calmify",
-    },
-    {
       title: "StudyGenie – AI learning assistant",
       image: "assets/studygenie.png",
       category: ["AI", "Full stack"],
@@ -151,31 +142,13 @@ export default {
       source: "https://github.com/ashokkumar272/TrainBuddy.git",
     },
     {
-      title: "RunDown – AI task manager",
-      image: "assets/rundown.png",
-      category: ["AI", "Backend"],
-      description: "Built an AI productivity assistant with Gemini and natural-language task extraction from Gmail and Google Calendar. OAuth 2.0 integrations automated scheduling, reached 90%+ deadline interpretation accuracy, and improved measured user productivity by 30%; adopted by 20+ beta testers within two weeks.",
-      tags: ["Python", "Flask", "Gemini API", "Google Calendar/Gmail APIs", "Natural language processing", "OAuth 2.0"],
-      demo: "https://rundown-sx8n.onrender.com/",
-      source: "https://github.com/ashokkumar272/RunDown.git",
-    },
-    {
       title: "FinLogix – Personal finance manager",
-      image: "assets/finlogix.png",
+      image: "assets/finlogix.jpg",
       category: ["Full stack"],
       description: "Full-stack personal finance platform with transaction tracking, dashboard analytics, JWT authentication, and AI-powered financial insights. Optimized PostgreSQL query patterns to maintain sub-200 ms response times under concurrent load.",
       tags: ["React", "TypeScript", "Flask", "PostgreSQL", "JWT", "REST APIs"],
       demo: "https://fin-logix.vercel.app",
       source: "https://github.com/ashokkumar272/Finlogix",
-    },
-    {
-      title: "Forever – Full-stack ecommerce platform",
-      image: "assets/forever.png",
-      category: ["Full stack"],
-      description: "Scalable ecommerce platform with secure authentication, product management, and payment integration.",
-      tags: ["React", "Node.js", "Express.js", "MongoDB", "Stripe API"],
-      demo: "https://forever-dl1q.onrender.com/",
-      source: "https://github.com/ashokkumar272/Forever.git",
     },
   ],
 
