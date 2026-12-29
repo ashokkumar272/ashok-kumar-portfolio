@@ -78,14 +78,22 @@ export default {
       org: "Autodesk",
       period: "July 2026–December 2026",
       description:
-        "Engineered Autodesk Fusion licensing diagnostics in C++, owning core functionality through end-to-end delivery. Built rule-based diagnostics that analyzed application caches, logs, and account data with 90%+ detection accuracy, enabling automated recovery. Integrated Qt interfaces with diagnostic workflows and one-click support reporting to eliminate manual log collection and streamline issue investigation.",
+        "Built C++ licensing diagnostics and recovery workflows for Autodesk Fusion.",
+      outcomes: [
+        "Detected licensing issues with over 90% accuracy using logs, cache files, and account data.",
+        "Added one-click reporting in Qt so users could send support details without collecting logs manually.",
+      ],
     },
     {
       role: "Software engineering intern",
       org: "Edubot Technologies",
       period: "May 2025–July 2025",
       description:
-        "Built and owned FinLogix, a full-stack personal finance platform using React, TypeScript, Flask, and PostgreSQL. Implemented transaction tracking, analytics, JWT authentication, and AI-powered financial insights. Designed REST APIs and optimized PostgreSQL queries to maintain sub-200 ms response times under concurrent load.",
+        "Built FinLogix, a personal finance app for tracking transactions and exploring spending patterns.",
+      outcomes: [
+        "Connected a React and TypeScript interface to authenticated Flask APIs and AI-powered financial insights.",
+        "Tuned PostgreSQL queries to keep API responses under 200 ms under concurrent load.",
+      ],
     },
     {
       role: "Member",
@@ -103,7 +111,7 @@ export default {
       period: "August 2023–May 2027",
       current: true,
       description:
-        "Pursuing a B.Tech in Computer Science with a 9.04/10 CGPA. Building a strong foundation in data structures and algorithms, object-oriented programming, DBMS, system design, and software engineering, with hands-on work in backend, full-stack, and AI applications.",
+        "CGPA 9.04/10. Coursework includes data structures, algorithms, database systems, and software engineering.",
     },
   ],
 
@@ -188,8 +196,6 @@ export default {
         eyebrow: "Selected work",
         title: "My",
         highlight: "projects",
-        intro:
-          "Recent projects that showcase my skills in backend engineering, full-stack development, AI integration, and modern web technologies.",
       },
     },
     {

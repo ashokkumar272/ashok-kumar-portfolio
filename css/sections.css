@@ -30,6 +30,13 @@
 .hero-content h1 {
   margin-top: var(--space-2);
 }
+.hero-greeting {
+  display: block;
+  margin-bottom: .35rem;
+  color: var(--text);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
 .hero-role {
   font-family: var(--font-mono);
   font-size: 1.05rem;
@@ -122,7 +129,7 @@
 /* ── Experience timeline ─────────────────── */
 .timeline-columns {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   gap: var(--space-8);
 }
 .timeline {
@@ -165,6 +172,13 @@
   font-size: 0.8rem;
   color: var(--text-muted);
 }
+.timeline-outcomes {
+  list-style: disc;
+  padding-left: 1.2em;
+  margin-top: .4rem;
+  color: var(--text-muted);
+}
+.timeline-outcomes li::marker { color: var(--accent); }
 .timeline-item h4 {
   margin-bottom: var(--space-2);
   font-size: 1.08rem;
@@ -183,7 +197,7 @@
 }
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-5);
 }
 .project-card {
@@ -205,12 +219,7 @@
 .project-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top;
-  transition: transform 700ms var(--ease);
-}
-.project-card:hover .project-media img {
-  transform: scale(1.05);
+  object-fit: contain;
 }
 .project-body {
   display: flex;
@@ -318,6 +327,22 @@
 }
 
 /* ── Responsive ──────────────────────────── */
+@media (min-width: 901px) and (max-height: 720px) {
+  .section--hero {
+    padding-block: var(--space-5);
+  }
+  .hero-content {
+    gap: var(--space-3);
+  }
+  .hero-content h1 {
+    margin-top: 0;
+    font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+  }
+  .portrait {
+    width: min(100%, 60svh, 360px);
+  }
+}
+
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -339,12 +364,33 @@
   }
 }
 
+@media (min-width: 561px) and (max-width: 1150px) {
+  .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .timeline-columns { grid-template-columns: 1fr; gap: var(--space-7); }
+}
 @media (max-width: 560px) {
   .section {
-    padding-block: var(--space-8);
+    padding-block: 2.75rem;
   }
   .section--hero {
-    padding-block: var(--space-6) var(--space-8);
+    padding-block: var(--space-4);
+  }
+  .hero-grid { gap: var(--space-4); }
+  .portrait { width: clamp(5rem, 18svh, 10rem); }
+  .hero-content { gap: var(--space-2); }
+  .hero-content h1 {
+    margin-top: 0;
+    font-size: clamp(2rem, 8.5vw, 2.75rem);
+  }
+  .hero-greeting {
+    font-size: 1rem;
+    margin-bottom: 0;
+  }
+  .hero-tagline {
+    font-size: 1rem;
+    line-height: 1.5;
   }
   .project-grid,
   .skill-grid,
@@ -356,8 +402,17 @@
     padding: var(--space-5);
   }
   .hero-actions .btn {
-    flex: 1;
+    white-space: nowrap;
   }
+}
+
+@media (max-width: 360px) and (max-height: 640px) {
+  .section--hero { padding-block: var(--space-3); }
+  .hero-grid { gap: var(--space-2); }
+  .portrait { width: 5rem; }
+  .hero-content { gap: .375rem; }
+  .hero-actions { gap: var(--space-2); margin-top: 0; }
+  .hero-actions .btn { padding-inline: .875rem; }
 }
 
 /* Skill labels and certification titles wrap instead of overflowing */

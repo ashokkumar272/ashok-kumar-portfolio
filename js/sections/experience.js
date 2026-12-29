@@ -1,11 +1,12 @@
 import { html } from "../lib/html.js";
 import { icon, sectionHeading } from "../lib/components.js";
 
-const timelineItem = ({ role, org, period, description, current }) => html`
+const timelineItem = ({ role, org, period, description, outcomes = [], current }) => html`
   <li class="timeline-item${current ? " is-current" : ""}" data-reveal>
     <p class="timeline-period">${period}${current && html` <span class="pill">Current</span>`}</p>
     <h4>${role} ${org && html`<span class="timeline-org">· ${org}</span>`}</h4>
     ${description && html`<p>${description}</p>`}
+    ${outcomes.length > 0 && html`<ul class="timeline-outcomes">${outcomes.map((item) => html`<li>${item}</li>`)}</ul>`}
   </li>
 `;
 

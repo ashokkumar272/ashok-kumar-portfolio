@@ -9,7 +9,7 @@ export default function renderHero(_section, { person, hero, social }) {
       <div class="hero-content">
         ${person.availability &&
         html`<p class="badge"><span class="badge-dot" aria-hidden="true"></span>${person.availability}</p>`}
-        <h1>${hero.greeting} <span class="accent">${person.name}</span></h1>
+        <h1><span class="hero-greeting">${hero.greeting}</span> <span class="accent">${person.name}</span></h1>
         <p class="hero-role">${person.role}</p>
         <p class="hero-tagline">${hero.tagline}</p>
         <div class="hero-actions">
